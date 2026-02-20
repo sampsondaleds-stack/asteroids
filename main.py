@@ -52,7 +52,7 @@ def main():
             for s in shots:
                 if s.collides_with(a): #check if an shot collides with an asteroid
                     log_event("asteroid_shot")
-                    a.kill() #remove the asteroid
+                    a.split() #split the asteroid (kills if small)
                     s.kill() #remove the shot
         for a in asteroids: #check if an asteroid collides with a player
             if a.collides_with(player):
